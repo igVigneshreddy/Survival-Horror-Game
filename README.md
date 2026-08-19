@@ -46,5 +46,9 @@ It began with haunting sounds echoing through the deep woods. Investigating the 
 *   **Tutorial & Core Mechanics:** Jimmy Vegas TV
 *   **Textures & Materials:** Jimmy Vegas (YT)
 
+*   ## Project Demo / Build
+You can view or download the project files and demo here:
+[Download / View Project Files on Google Drive](https://drive.google.com/file/d/1y0XDF94LH67S9XWOZjuTNC-ILBOpiiuB/view?usp=sharing)
+
 ---
 <p align="center"><b>Thanks for Playing!</b></p>
